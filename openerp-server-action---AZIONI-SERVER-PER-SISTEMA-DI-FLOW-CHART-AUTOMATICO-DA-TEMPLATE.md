@@ -8,8 +8,7 @@ per fare i test inserire un pulsante nella form task:
 
 azione eredita childs dalle task del progetto template
 # si parte a monte con una query che deve estrarre tutte le task che hanno un determinato id 
-# progetto project_id. probabilmente è un filtro da utilizzare nelle azioni programmata da 
-# cui si richiama questa azione server
+# progetto project_id. 
 
 #campi su cui si lavora:
 # x_child_ids 
